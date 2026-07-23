@@ -18,8 +18,8 @@ import { TodosModule } from './todos/todos.module';
         password: configService.get<string>('DB_PASSWORD'),
         database: configService.get<string>('DB_DATABASE'),
         entities: [__dirname + '/**/*.entity{.ts,.js}'],
-        synchronize: true, // Auto-create tables (HANYA untuk development!)
-        logging: true, // Menampilkan query SQL di console
+        synchronize: true, 
+        logging: true, 
         timezone: 'Z',
       }),
       inject: [ConfigService],

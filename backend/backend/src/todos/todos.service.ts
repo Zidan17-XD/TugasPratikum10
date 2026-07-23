@@ -18,7 +18,6 @@ export class TodosService {
   }
 
   async findAll(completed?: string): Promise<Todo[]> {
-    // Filter by completed only when the query param is explicitly provided
     if (completed === 'true' || completed === 'false') {
       return this.todoRepository.find({
         where: { completed: completed === 'true' },
